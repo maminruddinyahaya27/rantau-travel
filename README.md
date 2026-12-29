@@ -1,5 +1,7 @@
 # Rantau Travel — outbound travel landing page
 
+Live: https://maminruddinyahaya27.github.io/rantau-travel/
+
 A single page mockup for a fictional Malaysian outbound travel company (Kuala Lumpur).
 Everything on the page is sample content: brand, licence number, prices, reviews,
 photos and contact details are invented for the design.
